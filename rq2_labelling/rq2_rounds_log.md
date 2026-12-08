@@ -350,3 +350,29 @@ On hold since 5 Dec 2026: label-by-label review by both authors (coder/agreed co
 - Validation sample drawn blind to stratum: 151 of 1,511 pairs (10%, rounded), pandas sample with random_state 20261205 over the unique pair list in sheet order. 36 phase 1 pairs and 115 Phase 2 pairs; 356 key points; saved as validation_sample.csv.
 - Two sampled pairs exceed what can be read line by line: phase2 batch 01 row 48 (170,669 lines; over the 20,000-line rule; mostly a tokenizer JSON and three copies of a monograph) and row 28 (1.7 MB, almost all data/stations.json). Handling to be agreed with the user before they are reread.
 - Pushed by the user on 8 Dec 2026: rq2_labelling (Snapshot A) to GitHub branch RQ2-work (commits 60fc462 and a31ae67; .gitattributes keeps rq2_labelling byte-exact so checksums stay valid). Final snapshot and tag rq2-labels-frozen follow after validation.
+
+## Validation sample (10%): progress (8 Dec 2026)
+
+- Pairs 1-25 of 151 read in full (sample order; phase 1 rounds 01-07), 65 key points. Data files read as compact listings by script (every changed line shown); moved files matched by content. Labels changed: 0. Boundary, unchanged: 4.
+
+- Pairs 26-50 read (sample order; phase 1 rounds 07-08 and phase 2 batches 01-03), 80 key points. Read full except phase2 batch01 rows 28 and 48 (skim method, flagged; row 48 read through the key-point files only, as agreed). Labels changed: 1 (phase2 batch01 row 37 key point 4, Adaptive -> Corrective; sheet updated). Boundary, unchanged: 0. Running total after 50 pairs: 145 key points, 1 changed (0.7%), 4 boundary.
+
+- Pairs 51-75 read in full (sample order; phase 2 batches 03-09), 66 key points. Labels changed: 0. Boundary, unchanged: 7 (batch 03 rows 126 kp4 and 136 kp1; batch 04 row 181 kp1; batch 05 rows 217 kp2 and 233 kp1; batch 07 row 309 kp2; batch 08 row 352 kp4). Running total after 75 pairs: 211 key points, 1 changed (0.5%), 11 boundary.
+
+- Pairs 76-100 read in full (sample order; phase 2 batches 10-14), 52 key points. Labels changed: 2, sheets updated (batch 12 row 564 kp1 Perfective -> Non-functional, code-comment rule; batch 12 row 573 kp2 Perfective -> Corrective, author changelog lists the redirect DNS check as a fix). Boundary, unchanged: 8 (batch 10 rows 470 kp1 and 485 kp2; batch 11 row 516 kp1 and kp2; batch 13 row 625 kp1; batch 14 rows 670 kp1, 660 kp3 and kp5). Running total after 100 pairs: 263 key points, 3 changed (1.1%), 19 boundary.
+
+- Pairs 101-125 read (sample order; phase 2 batches 14-22), 48 key points. Read full, except batch 21 row 1018 (originally skim-labelled): its docs read in full and the old and new provider scripts compared by script after normalising the provider name, with all 1,076 differing lines read. Labels changed: 0. Boundary, unchanged: 10 (batch 14 rows 687 kp1 and 700 kp1; batch 17 rows 847 kp1 and 802 kp3; batch 19 row 945 kp1; batch 20 row 953 kp2; batch 21 rows 1003 kp1, 1006 kp1, 1007 kp1 and 1018 kp5). Running total after 125 pairs: 311 key points, 3 changed (1.0%), 29 boundary.
+
+- Pairs 126-151 read in full (sample order; phase 2 batches 22-26), 45 key points. Labels changed: 0. Boundary, unchanged: 6 (batch 22 row 1089 kp1; batch 24 row 1168 kp1; batch 25 row 1205 kp1; batch 26 rows 1257 kp1, 1281 kp1 and 1283 kp1). Running total after 151 pairs: 356 key points, 3 changed (0.8%), 35 boundary.
+
+## Validation sample (10%) (8 Dec 2026)
+
+- Date: 8 Dec 2026. Rules: frozen v2.6, unchanged. Sample: validation_sample.csv as drawn (not redrawn), 151 pairs and 356 key points, all read.
+- Read modes (key points): full 330; full, scripted comparison 7 (batch 21 row 1018: docs read in full, old and new provider scripts compared by script after normalising the provider name, all 1,076 differing lines read); skim 19 (phase2 batch 01 rows 28 and 48, flagged; row 28 mostly data/stations.json; row 48 read through the key-point files only, as agreed with the user). Two pairs first labelled by skim were read in full here: batch 21 row 1018 (as above) and batch 22 row 1095 (every line). Data, lock and generated files were read as compact listings by script, with every changed line shown.
+- Labels changed (3), each sheet updated with a "Rechecked (validation) 8 Dec 2026" reason:
+  - phase2 batch 01 row 37 kp4: Adaptive -> Corrective (medium). The author's README version history lists the endpoint fix (R8).
+  - phase2 batch 12 row 564 kp1: Perfective -> Non-functional (high). Only a header code comment changes (code-comment precedent, batch 25 row 1246).
+  - phase2 batch 12 row 573 kp2: Perfective -> Corrective (medium). The author's changelog lists the redirect DNS check as a fix, and the old code followed redirects unchecked (R8, R15).
+- Change rate: overall 3 of 356 key points (0.8%). Phase 1: 0 of 86 (0.0%; 36 pairs). Batches 1-6: 1 of 103 (1.0%; 30 pairs). Batches 7-9: 0 of 22 (0.0%; 9 pairs). Batches 10-26: 2 of 145 (1.4%; 76 pairs).
+- Boundary, unchanged: 35 key points (judgment calls the rules allow either way; listed in the progress lines above).
+- Decision: change rate under 5%, so the labels are validated. No full reread. Next: Snapshot B checksums, then the user commits, pushes and tags rq2-labels-frozen.
