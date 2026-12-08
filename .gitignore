@@ -8,3 +8,4 @@ clawhub_*
 rq1_frame.parquet
 
 coding_rounds/_version_files/
+regen/_version_files/
