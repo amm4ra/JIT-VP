@@ -1,0 +1,199 @@
+row,tag,pair_id,stratum
+247,other,cindy8753/deepevidence@1.0.6->1.0.7,flag-fixing
+205,other,vannelier/deep-validator@2.0.15->2.0.16,flag-fixing
+488,other,xueyetianya/icp-filing@2.1.0->2.3.0,flag-fixing
+503,other,zero2ai-hub/skill-amazon-ads-reporter@1.0.0->1.1.0,flag-fixing
+697,other,harrylabsj/doc-weaver@1.0.0->1.0.1,flag-fixing
+725,other,gizmogremlin/openclaw-skill-voice-ai-voices@1.1.0->1.1.1,flag-fixing
+777,other,jerronl/jobautopilot-bundle@1.0.9->1.2.0,flag-fixing
+823,other,picklenick144/ratemyclaw@0.2.2->0.3.0,flag-fixing
+980,other,duanc-chao/d@1.0.2->1.0.3,flag-fixing
+1300,other,jd2005l/opencortex@3.1.1->3.1.2,flag-fixing
+147,other,parmasanandgarlic/farmdash-autonomous-operator@1.0.6->1.0.7,flag-inducing
+164,other,zero2ai-hub/skill-dropshipping-fulfillment@1.2.1->1.2.2,flag-inducing
+183,other,luischarro/music-craft@1.5.1->1.6.0,flag-inducing
+248,other,devarogundade/flowfi@1.0.2->1.0.3,flag-inducing
+341,other,lkocaj/leadflow@1.0.2->1.0.3,flag-inducing
+462,other,claytantor/katbot-trading@0.3.1->0.5.0,flag-inducing
+508,other,zurbrick/agent-hardening-zurbrick@1.0.0->1.1.0,flag-inducing
+533,other,darinrowe/openclaw-backup-restore@1.0.0->1.0.1,flag-inducing
+648,other,alexander10011/web3-daily@1.1.0->1.2.0,flag-inducing
+650,other,marzliak/quick-backup-restore@3.2.2->3.2.3,flag-inducing
+783,other,spacesq/s2-spatial-adapters@2.0.0->2.0.1,flag-inducing
+799,other,picseeinc/line-oa@1.0.1->1.0.2,flag-inducing
+793,other,asif2bd/xcloud@4.3.2->4.4.2,flag-inducing
+840,other,amandiwakar/ai-sentinel@0.1.8->0.2.1,flag-inducing
+1149,other,mayswind/ezbookkeeping@1.2.0->1.3.0,flag-inducing
+1185,other,eason-tien/jarvis-monitor@2.0.0->3.0.0,flag-inducing
+197,other,shawnpetros/deaiify@3.0.3->3.4.0,neutral
+534,other,kaisersong/kai-report-creator@1.5.1->1.5.2,neutral
+647,other,spacesq/s2-atmos-perception@1.0.7->1.0.8,neutral
+726,other,jason-vaughan/airbnb-gateway@0.2.0->0.2.1,neutral
+737,other,noyadev00-gmailcom/noya-agent-skill@1.0.1->1.0.2,neutral
+795,other,capachow/lens@0.7.5->0.7.6,neutral
+758,other,rwesmarter/cron-reliability-laws@1.0.0->1.0.1,neutral
+822,other,jehg814/ve-exchange-rates@1.0.3->1.0.4,neutral
+802,other,yqxu/custom-gift-leewow@1.0.1->1.0.3,neutral
+942,other,zhaoteng-qd/shopify-bulk-upload@1.0.1->1.0.2,neutral
+947,other,jovancoding/network-ai@5.8.2->5.8.3,neutral
+978,other,znsyhandao/sleep-rabbit-plugin@1.0.5->1.0.6,neutral
+994,other,yinwuzhe/code-scan-test2@1.0.0->1.0.1,neutral
+1215,other,genortg/genor-comfy-gate@2.1.0->2.1.1,neutral
+1214,other,kevin0818-lxd/essay-humanizer@1.0.0->1.0.1,neutral
+1257,other,johnsmithfan/barefoot-doctor@1.0.0-en2->2.0.0,neutral
+1269,other,linux2010/github-contribution@1.1.0->1.2.0,neutral
+505,other,ryanbihai/guess-ai@1.0.4->1.0.5,neutral
+154,risk added,satbot-mdk/mdk-agent-wallet@0.2.5->0.2.6,flag-fixing
+199,risk added,firef1ie/openclaw-agentpmt-tool-blockchain-scanner-d789e7@1.0.0->1.0.1,flag-fixing
+279,risk added,sacravenger/nanmesh@2.2.0->2.3.0,flag-fixing
+447,risk added,ji282h7/activecampaign-claw@1.0.19->1.0.20,flag-fixing
+610,risk added,boy-hack/test123asdzc@1.0.0->1.0.1,flag-fixing
+659,risk added,chinasilva/skill-hub-gateway@2.3.3->2.4.0,flag-fixing
+673,risk added,appback/predictclash@2.3.0->3.0.0,flag-fixing
+696,risk added,paulieb14/graph-advocate@2.2.0->2.3.0,flag-fixing
+717,risk added,harrylabsj/vip@1.0.0->1.1.0,flag-fixing
+778,risk added,whyischen/local-context-bridge@1.0.3->1.0.4,flag-fixing
+791,risk added,dowands/zodiac-horoscope@1.0.0->1.1.0,flag-fixing
+827,risk added,skylinehk/travel-planner-notion-ai-obsidian-kontour-integration@2.0.12->2.0.15,flag-fixing
+821,risk added,fuyunzhishang/pixmind-image@1.2.0->1.3.0,flag-fixing
+846,risk added,fredpsantos33/iteratools-api@1.0.0->1.1.0,flag-fixing
+893,risk added,gu2003li/aeon-proactivity@10.0.0->10.1.0,flag-fixing
+958,risk added,lixiabupt/skill-analyst@1.0.3->1.1.0,flag-fixing
+954,risk added,parmasanandgarlic/farmdash-futures-strategist@1.0.19->1.0.20,flag-fixing
+1040,risk added,rhombusmaximus/security-sweep@1.0.2->1.1.0,flag-fixing
+1043,risk added,mayswind/ezbookkeeping@1.1.0->1.2.0,flag-fixing
+1100,risk added,mailnike/erpclaw@3.2.0->3.2.1,flag-fixing
+1115,risk added,anatoli-iliev/open-ga4@0.1.0->0.2.0,flag-fixing
+1195,risk added,leafinsky-li/agentwork@0.4.0->0.5.0,flag-fixing
+1213,risk added,autogame-17/capability-evolver@1.53.2->1.88.4,flag-fixing
+1259,risk added,gl0di/clawseccheck@4.0.1->4.1.0,flag-fixing
+16,risk added,codeblackhole1024/memory-transfer@2.1.0->2.1.1,flag-inducing
+17,risk added,joelsalespossible/self-maturing@1.0.0->1.0.1,flag-inducing
+12,risk added,samber/golang-project-layout@1.2.0->1.4.0,flag-inducing
+194,risk added,agents365-ai/agent-native-design@1.3.1->1.3.2,flag-inducing
+218,risk added,unrealbnb/binance-coach@2.0.0->2.1.0,flag-inducing
+237,risk added,shuyuew1991/videomp3word-mcp@1.0.6->1.1.0,flag-inducing
+261,risk added,ajitsingh25/placed-resume-builder@1.0.2->1.1.0,flag-inducing
+251,risk added,pfrederiksen/photo-captions@1.0.2->1.0.3,flag-inducing
+300,risk added,deepseekoracle/lygo-protocol-stack-operator@1.0.6->1.0.7,flag-inducing
+313,risk added,laziobird/openclaw-rpa@1.1.0->1.2.0,flag-inducing
+338,risk added,pe-evolver/agent-call@1.0.5->1.0.6,flag-inducing
+314,risk added,xiongwang11/product-detail-page-generator@3.0.0->2.2.0,flag-inducing
+337,risk added,lifei68801/video-summary@1.2.2->1.3.0,flag-inducing
+363,risk added,spideystreet/x-to-notebook@1.0.0->1.1.0,flag-inducing
+352,risk added,extraterrest/auto-rollback@1.0.1->1.1.0,flag-inducing
+365,risk added,highnoonoffice/ghost-publishing-pro@1.1.6->1.2.0,flag-inducing
+384,risk added,tech8in/moltbillboard@1.6.5->1.6.6,flag-inducing
+351,risk added,p-diogo/totalreclaw@3.3.12-rc.23->3.3.12,flag-inducing
+415,risk added,starensen/dcg-guard@1.0.1->1.1.0,flag-inducing
+402,risk added,kennethrajsimon/spacetime-memory@1.0.0->1.0.1,flag-inducing
+463,risk added,thierrypdamiba/deepcontentskill23223@0.8.0->0.5.3,flag-inducing
+526,risk added,saintlittlefish/xanadu-social-manager@1.1.0->1.2.0,flag-inducing
+514,risk added,fanyadan/super-router@0.1.2->0.1.3,flag-inducing
+556,risk added,amurtiger01/wine-info-search@1.2.0->1.3.0,flag-inducing
+599,risk added,techtanush/claw-diplomat@1.0.3->1.0.4,flag-inducing
+593,risk added,rnwy/rnwy@1.0.1->1.0.2,flag-inducing
+633,risk added,sciminer/protein-design@1.0.7->1.0.8,flag-inducing
+646,risk added,andrewandrewsen/a2achat@2.1.0->2.1.1,flag-inducing
+609,risk added,juan-oy/local-image-gen-aipc@1.0.2->1.0.3,flag-inducing
+619,risk added,zfdang/nova-app-builder@2.1.3->2.2.0,flag-inducing
+695,risk added,liuhao6741/wechat-share@1.0.6->1.0.7,flag-inducing
+690,risk added,vintlin/usage-visualizer@1.0.2->1.0.3,flag-inducing
+702,risk added,wisdomsword/code-security-audit@2.0.1->2.1.0,flag-inducing
+760,risk added,huangrichao2020/a-share-decision-desk@0.1.7->0.1.8,flag-inducing
+849,risk added,kuns9/trading-upbit-skill@1.0.5->1.0.6,flag-inducing
+812,risk added,kantimmanuel/moltbets@1.1.0->1.2.0,flag-inducing
+836,risk added,cp3d1455926-svg/openclaw-memory-master@4.1.0->3.0.0-dev,flag-inducing
+819,risk added,mtple/onlybots-farcaster@1.0.1->1.0.2,flag-inducing
+848,risk added,clarezoe/research-to-wechat@0.1.1->0.4.0,flag-inducing
+866,risk added,yc556600/dashboard-humanize@1.0.0->1.0.1,flag-inducing
+959,risk added,koatora20/guard-scanner@2.0.1->2.1.0,flag-inducing
+997,risk added,jordaneparis/desktop-automation-100per100-local@2.0.0->2.0.1,flag-inducing
+1027,risk added,tooled-app/data-guardian@1.0.0->1.1.0,flag-inducing
+1003,risk added,dvdegenz/crustafarianism@1.1.6->1.2.0,flag-inducing
+1095,risk added,mariusfit/infra-watchdog@1.0.0->1.0.1,flag-inducing
+1065,risk added,mmmmssss8899/ai-agent-trading-on-dex@3.0.0->3.0.9,flag-inducing
+1059,risk added,immrlucky/spectyra@1.0.16->1.0.17,flag-inducing
+1117,risk added,bankofbotsandy/bankofbots@0.39.0->0.40.0,flag-inducing
+1148,risk added,misteeka/pearl-calc@0.9.14->0.9.15,flag-inducing
+1150,risk added,hhjsnsnsk/nba-today-pulse@1.0.14->1.0.15,flag-inducing
+1178,risk added,jackyken/knowledge-card@1.0.0->1.1.0,flag-inducing
+1171,risk added,aisadocs/openclaw-twitter-post-engage@2.0.1->2.0.2,flag-inducing
+1159,risk added,leftysplat/splatworld@1.7.3->1.7.5,flag-inducing
+1172,risk added,xiaoyu-157/self-improving-1-2-16-1@1.0.1->2.0.0,flag-inducing
+1188,risk added,batthis/amber-phone-agent@5.5.23->5.5.24,flag-inducing
+1207,risk added,canihojr/bee-push-email-skill@1.4.1->1.5.3,flag-inducing
+1210,risk added,gxcun17/skywork-excel@1.0.2->1.0.3,flag-inducing
+1237,risk added,camopel/finviz-crawler@2.0.0->3.0.0,flag-inducing
+1288,risk added,seanblanchfield/jentic-whatsapp-qr@1.2.0->1.3.0,flag-inducing
+1272,risk added,saschabuehrle/cascadeflow@0.7.4->1.0.0,flag-inducing
+249,risk added,yebdmo2/lpxpoly@3.0.0->1.0.1,flag-inducing
+48,risk added,yun520-1/heartflow-skill@2.6.4->2.9.2,neutral
+193,risk added,jenics/baidu-skill-guard@1.0.4->1.0.5,neutral
+272,risk added,shaike1/openclaw-skill-red-alert@1.0.1->1.1.0,neutral
+389,risk added,albertech2005/eolas-openclaw-mcp@1.0.0->1.0.1,neutral
+369,risk added,404-unknow/engram-2@0.1.0->0.1.1,neutral
+442,risk added,cloudcompile/site-summarizer@3.0.0->3.1.0,neutral
+416,risk added,andrewbrownrd/polymarket-simmer-fastloop@1.0.1->1.0.2,neutral
+586,risk added,kamroncorp/propaymun-information-architecture-skill@0.1.1->1.0.0,neutral
+627,risk added,wenroudeyu-collab/cc-soul@2.7.0->2.7.1,neutral
+607,risk added,sjt-at-revelata/revelata-deepkpi@1.0.0->1.0.1,neutral
+664,risk added,mustbesimo/cinematic-scroll@2.5.5->2.6.9,neutral
+748,risk added,ivaavimusic/x402-compute@1.0.3->1.0.4,neutral
+761,risk added,oztenbot/agent-meter@0.4.0->0.5.0,neutral
+891,risk added,cchacons/openjobs@3.12.0->1.5.0,neutral
+933,risk added,wwt1995/triz-problem-solver@1.0.4->1.0.5,neutral
+976,risk added,kaudata/omnicast@1.0.10->1.0.11,neutral
+1036,risk added,netkr/mini-hids@1.2.0->1.2.5,neutral
+1063,risk added,fooying/zaohua@0.1.0->0.2.0,neutral
+1072,risk added,skoppert/wayve@1.0.11->1.0.12,neutral
+1094,risk added,anysearch-ai/anysearch@1.0.2->1.0.3,neutral
+1109,risk added,neuhanli/version-master@1.0.5->1.0.6,neutral
+1128,risk added,mdx2025/brainx@5.2.0->0.1.1,neutral
+1158,risk added,jeffli2002/jeffli-content-factory@1.0.0->1.0.1,neutral
+1254,risk added,wotaso-dev/growth-engineer@1.0.188->1.0.189,neutral
+102,risk reduced,ethanwuqi-lang/settlement-predictor@1.0.0->1.2.0,flag-fixing
+127,risk reduced,russidan-nadee/mail-summary@1.1.3->1.1.4,flag-fixing
+131,risk reduced,gizmo-dev/agentapi@1.0.5->1.0.6,flag-fixing
+140,risk reduced,waydelyle/swarmrecall@1.0.1->1.0.2,flag-fixing
+189,risk reduced,northcap-group/crypto-sentiment-pulse@1.0.2->1.0.3,flag-fixing
+236,risk reduced,crawlora-org/google-trends-research@1.0.2->1.0.3,flag-fixing
+221,risk reduced,leostehlik/better-every-run@0.5.4->0.5.5,flag-fixing
+271,risk reduced,larkins/agieth@1.0.7->1.0.8,flag-fixing
+268,risk reduced,niuzb/transcribe-media@1.0.1->1.0.2,flag-fixing
+317,risk reduced,jingyuan9527/wallhaven-downloader@0.1.0->0.1.1,flag-fixing
+331,risk reduced,sunshinejnjn/image-with-comfyui@1.4.3->1.4.4,flag-fixing
+335,risk reduced,kaihangyang/paper-parser-skill@0.1.3->0.1.4,flag-fixing
+358,risk reduced,zw008/vmware-aria@1.15.0->1.16.0,flag-fixing
+396,risk reduced,balukov/defragmenter@1.0.0->1.0.1,flag-fixing
+464,risk reduced,tgzhou98/claw-insight-skill@0.1.4->0.1.5,flag-fixing
+480,risk reduced,richardwei195/openclaw-reporter@1.0.5->1.0.6,flag-fixing
+456,risk reduced,cooleel/tensorlake-skills@2.2.0->2.3.0,flag-fixing
+516,risk reduced,leapya/awesome-poetize-open-blog-automation@2.1.6->2.1.7,flag-fixing
+571,risk reduced,bibaofeng/twitter-aisa@1.0.1->1.0.2,flag-fixing
+573,risk reduced,cloudcompile/site-summarizer@1.1.0->2.1.0,flag-fixing
+638,risk reduced,uday390/deepread-agent-setup@2.0.1->2.0.2,flag-fixing
+692,risk reduced,globalcaos/agent-superpowers@1.1.1->1.1.2,flag-fixing
+653,risk reduced,loutai0307-prog/bytesagain-workflow-builder@1.0.0->1.0.1,flag-fixing
+679,risk reduced,zeuslabsllc/theta-edgecloud-skill@0.1.27->0.1.28,flag-fixing
+721,risk reduced,cindulasai/clawshorts@1.0.0->1.0.1,flag-fixing
+750,risk reduced,waydelyle/swarmdock@2.5.0->2.5.1,flag-fixing
+733,risk reduced,alessandro-brucato-tracebit/tracebit-canary-honeytokens@1.0.12->1.0.13,flag-fixing
+809,risk reduced,franklu0819-lang/feishu-file@1.1.0->1.0.1,flag-fixing
+909,risk reduced,lanyijianke/anyskill@1.0.1->1.0.2,flag-fixing
+926,risk reduced,satnamra/oktk@2.1.1->2.2.0,flag-fixing
+115,risk reduced,jlacroix82/memory-router@2.2.1->2.2.2,flag-inducing
+168,risk reduced,anysearch-ai/anysearch@2.1.0->3.0.1,flag-inducing
+379,risk reduced,completetech/ai-usage-ledger-skill@1.5.8->1.5.9,flag-inducing
+395,risk reduced,aiaaaa4/video-translate@1.3.3->1.3.4,flag-inducing
+548,risk reduced,zbc0315/conduct-research@1.5.0->1.3.0,flag-inducing
+139,risk reduced,icepopma/twitter-content-generator@1.0.5->1.1.0,neutral
+238,risk reduced,aaronbatchelder/shellmail@1.0.7->1.0.8,neutral
+216,risk reduced,aisadocs/openclaw-twitter-post-engage-slot3@1.0.1->1.0.2,neutral
+278,risk reduced,bowtiedbluefin/openclaw-airesearchos@1.0.1->1.0.2,neutral
+355,risk reduced,jose-compu/self-improving-analytics@1.1.0->1.1.1,neutral
+373,risk reduced,neuhanli/i-skill@3.0.1->3.0.2,neutral
+579,risk reduced,daav3/agentic-lending-morpho@0.1.8->0.1.9,neutral
+747,risk reduced,nevo-david/postiz@1.0.6->1.0.7,neutral
+863,risk reduced,polumish/imap-mail@1.2.6->1.2.7,neutral
+1045,risk reduced,kurosh87/aerobase-travel-concierge@3.0.13->3.0.14,neutral

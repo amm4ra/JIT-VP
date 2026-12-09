@@ -1,0 +1,11 @@
+,flag-inducing,flag-fixing,neutral,total
+Perfective + Non-functional,70,62,61,193
+Perfective + Implementation,79,38,46,163
+Corrective + Perfective,35,64,39,138
+Implementation + Non-functional,43,19,37,99
+Corrective + Non-functional,21,21,26,68
+Corrective + Implementation,24,15,11,50
+Adaptive + Perfective,19,11,8,38
+Adaptive + Implementation,11,6,8,25
+Adaptive + Non-functional,13,6,6,25
+Corrective + Adaptive,3,1,1,5

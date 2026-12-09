@@ -1,0 +1,35 @@
+skill,pair_id,stratum,categories
+632657122/comic,632657122/comic@0.1.0->0.1.1,flag-fixing,"Perfective, Non-functional"
+632657122/comic,632657122/comic@1.0.6->1.0.7,flag-inducing,Corrective
+bankofbotsandy/bankofbots,bankofbotsandy/bankofbots@0.39.0->0.40.0,flag-inducing,Implementation
+bankofbotsandy/bankofbots,bankofbotsandy/bankofbots@0.52.5->0.52.6,flag-fixing,Perfective
+haonings/android-armor-breaker,haonings/android-armor-breaker@1.1.3->1.1.4,flag-fixing,Implementation
+haonings/android-armor-breaker,haonings/android-armor-breaker@2.2.4->2.2.5,flag-inducing,Non-functional
+hieuhani/entradex,hieuhani/entradex@0.1.10->0.1.11,flag-fixing,Corrective
+hieuhani/entradex,hieuhani/entradex@0.1.2->0.1.3,flag-inducing,Perfective
+hosuke/llmwiki,hosuke/llmwiki@0.7.10->0.8.0,flag-inducing,Perfective
+hosuke/llmwiki,hosuke/llmwiki@0.7.7->0.7.8,flag-fixing,Non-functional
+leafinsky-li/agentwork,leafinsky-li/agentwork@0.4.0->0.5.0,flag-fixing,Perfective
+leafinsky-li/agentwork,leafinsky-li/agentwork@0.7.0->0.8.0,flag-inducing,Implementation
+lucioliu/relic-soul-chip,lucioliu/relic-soul-chip@1.0.1->1.0.2,flag-fixing,Perfective
+lucioliu/relic-soul-chip,lucioliu/relic-soul-chip@1.0.4->1.1.1,flag-inducing,"Perfective, Implementation"
+mailnike/erpclaw,mailnike/erpclaw@3.0.0->3.1.0,flag-inducing,"Perfective, Implementation, Non-functional"
+mailnike/erpclaw,mailnike/erpclaw@3.2.0->3.2.1,flag-fixing,"Perfective, Implementation"
+mayswind/ezbookkeeping,mayswind/ezbookkeeping@1.1.0->1.2.0,flag-fixing,"Corrective, Perfective"
+mayswind/ezbookkeeping,mayswind/ezbookkeeping@1.2.0->1.3.0,flag-inducing,Perfective
+myclaw-ai/openclaw-auto-dream,myclaw-ai/openclaw-auto-dream@4.0.1->4.0.2,flag-inducing,Non-functional
+myclaw-ai/openclaw-auto-dream,myclaw-ai/openclaw-auto-dream@4.0.2->4.0.3,flag-fixing,"Corrective, Perfective"
+neiljo-gy/agent-collaboration-network,neiljo-gy/agent-collaboration-network@0.17.11->0.17.13,flag-fixing,Implementation
+neiljo-gy/agent-collaboration-network,neiljo-gy/agent-collaboration-network@0.3.0->0.3.1,flag-inducing,Implementation
+nexecuteinc/cmdbcompass,nexecuteinc/cmdbcompass@1.0.0->1.0.1,flag-fixing,"Perfective, Non-functional"
+nexecuteinc/cmdbcompass,nexecuteinc/cmdbcompass@1.0.3->1.0.4,flag-inducing,"Perfective, Non-functional"
+oboda0/task-specialist,oboda0/task-specialist@1.2.0->1.2.1,flag-inducing,"Corrective, Perfective, Non-functional"
+oboda0/task-specialist,oboda0/task-specialist@2.0.0->2.0.1,flag-fixing,"Corrective, Perfective"
+surlebeat/conference-intern,surlebeat/conference-intern@1.1.0->1.2.0,flag-fixing,Perfective
+surlebeat/conference-intern,surlebeat/conference-intern@2.0.2->2.0.3,flag-inducing,Corrective
+ultronprime2026/proxyclaw,ultronprime2026/proxyclaw@2.3.0->2.4.0,flag-inducing,Non-functional
+ultronprime2026/proxyclaw,ultronprime2026/proxyclaw@2.5.0->2.5.1,flag-fixing,Non-functional
+voyageragent/voyager-travel-agent,voyageragent/voyager-travel-agent@1.0.3->1.0.4,flag-inducing,Perfective
+voyageragent/voyager-travel-agent,voyageragent/voyager-travel-agent@1.0.4->1.0.5,flag-fixing,"Perfective, Non-functional"
+yugoo/yugoo-app-builder,yugoo/yugoo-app-builder@1.0.0->1.0.1,flag-fixing,Corrective
+yugoo/yugoo-app-builder,yugoo/yugoo-app-builder@1.0.1->1.0.2,flag-inducing,Adaptive

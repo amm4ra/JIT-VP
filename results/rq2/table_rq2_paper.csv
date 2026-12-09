@@ -1,0 +1,6 @@
+Category,Flag-inducing (n=392),Flag-fixing (n=388),Neutral (n=384),Inducing vs neutral: OR (q),Fixing vs neutral: OR (q)
+Corrective,16.8%,33.5%,20.8%,0.77 (0.337),1.91 (0.001)*
+Adaptive,12.5%,5.7%,6.5%,2.05 (0.016)*,0.86 (0.818)
+Perfective,58.9%,61.1%,57.8%,1.05 (0.824),1.15 (0.542)
+Implementation,34.4%,17.3%,27.3%,1.40 (0.090),0.55 (0.005)*
+Non-functional,37.5%,32.5%,36.7%,1.03 (0.824),0.83 (0.377)
